@@ -35,6 +35,12 @@ const FEATURED_PROJECTS = {
     width: 677,
     height: 602,
   },
+  bajada: {
+    href: "https://santino-aued.itch.io/bajada-de-bandera",
+    image: "assets/img/project-bajada-de-bandera.jpg",
+    width: 1672,
+    height: 941,
+  },
 };
 
 const CONTENT = {
@@ -76,10 +82,10 @@ const CONTENT = {
         "Trabajo con Git y un historial de commits ordenado.",
         "Me gusta entender el problema completo, no solo la parte que me toca.",
       ],
-      experienceTitle: "Experiencia actual",
+      experienceTitle: "Experiencia",
       experienceRole: "Product Manager",
       experienceText:
-        "Actualmente me desempeño como Product Manager en el desarrollo de un videojuego para un cliente real, como parte de las prácticas profesionales supervisadas de la carrera.",
+        "Fui Product Manager en el desarrollo de un videojuego para un cliente real, como parte de las prácticas profesionales supervisadas de la carrera. Ahí aprendí a liderar un equipo de trabajo, ordenar prioridades y entregar un producto de calidad en tiempos acotados.",
       techTitle: "Tecnologías",
       projectsTitle: "Proyectos",
       contactTitle: "Contacto",
@@ -112,6 +118,14 @@ const CONTENT = {
           text: "Juego hecho en equipo para la Game Jam de Videojuegos UTN. Quedamos en el tercer puesto entre 22 juegos participantes.",
           cta: "Jugar en itch.io",
           imageAlt: "Portada de Resurge: un pequeño robot blanco asomándose entre chatarra oxidada, con la insignia de tercer puesto de la Jam de Videojuegos UTN.",
+        },
+        {
+          id: "bajada",
+          title: "Bajada de Bandera",
+          badge: "Game Jam BA 2026 · 3.ª edición",
+          text: "Anomaly game narrativo ambientado en Buenos Aires: sos un taxista que tiene que deducir a qué zona van tus pasajeros y descubrir quiénes son personas reales y quiénes se hacen pasar por ellas. Hice la programación y la UI en un equipo de cinco.",
+          cta: "Jugar en itch.io",
+          imageAlt: "Portada de Bajada de Bandera: un taxi porteño negro y amarillo de noche frente a Caminito, en La Boca.",
         },
       ],
       projects: [
@@ -212,10 +226,10 @@ const CONTENT = {
         "I work with Git and keep a clean commit history.",
         "I like to understand the whole problem, not just my part of it.",
       ],
-      experienceTitle: "Current experience",
+      experienceTitle: "Experience",
       experienceRole: "Product Manager",
       experienceText:
-        "I'm currently working as Product Manager on a game being developed for a real client, as part of my degree's supervised professional internship.",
+        "I was Product Manager on a game developed for a real client, as part of my degree's supervised professional internship. There I learned to lead a team, set priorities and deliver a quality product on tight timelines.",
       techTitle: "Technologies",
       projectsTitle: "Projects",
       contactTitle: "Contact",
@@ -248,6 +262,14 @@ const CONTENT = {
           text: "A team project made for the UTN Video Game Jam. We placed third out of 22 entries.",
           cta: "Play on itch.io",
           imageAlt: "Resurge cover art: a small white robot peeking out from rusty scrap, with the UTN Video Game Jam third place badge.",
+        },
+        {
+          id: "bajada",
+          title: "Bajada de Bandera",
+          badge: "Game Jam BA 2026 · 3rd edition",
+          text: "A narrative anomaly game set in Buenos Aires: you're a taxi driver who has to work out where your passengers are going and spot who is a real person and who is only pretending. I did the programming and UI in a team of five.",
+          cta: "Play on itch.io",
+          imageAlt: "Bajada de Bandera cover art: a black and yellow Buenos Aires taxi at night in front of Caminito, La Boca.",
         },
       ],
       projects: [

@@ -648,6 +648,8 @@ main.is-switching {
 /* ---------- Featured project ---------- */
 
 .featured {
+  display: grid;
+  gap: var(--space-5);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -706,20 +708,10 @@ main.is-switching {
   color: var(--color-muted);
 }
 
-/* Wide screens: cover on the left, text on the right */
+/* Wide screens: featured games side by side, cover on top */
 @media (min-width: 48rem) {
-  .featured-card {
-    flex-direction: row;
-  }
-
-  .featured-card__media {
-    flex: 1.15;
-    aspect-ratio: 677 / 602;
-  }
-
-  .featured-card__body {
-    justify-content: center;
-    padding: var(--space-7);
+  .featured {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
