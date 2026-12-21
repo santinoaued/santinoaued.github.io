@@ -41,6 +41,12 @@ const FEATURED_PROJECTS = {
     width: 1672,
     height: 941,
   },
+  netbreak: {
+    href: "https://santino-aued.itch.io/net",
+    image: "assets/img/project-netbreak.png",
+    width: 630,
+    height: 500,
+  },
 };
 
 const CONTENT = {
@@ -126,6 +132,14 @@ const CONTENT = {
           text: "Anomaly game narrativo ambientado en Buenos Aires: sos un taxista que tiene que deducir a qué zona van tus pasajeros y descubrir quiénes son personas reales y quiénes se hacen pasar por ellas. Hice la programación y la UI en un equipo de cinco.",
           cta: "Jugar en itch.io",
           imageAlt: "Portada de Bajada de Bandera: un taxi porteño negro y amarillo de noche frente a Caminito, en La Boca.",
+        },
+        {
+          id: "netbreak",
+          title: "Netbreak",
+          badge: "Red Jam · 1.ª edición",
+          text: "Simulador de hacker hecho para la Red Jam de la comunidad de desarrolladores Red Point: robás datos a empresas y los vendés en el mercado negro para pagar tus deudas y no quedar en la calle. Trabajé en la programación en un equipo de cinco.",
+          cta: "Jugar en itch.io",
+          imageAlt: "Portada de Netbreak: una persona cabeza abajo con cables conectados a la cabeza y una ventana con calaveras pixeladas sobre los ojos.",
         },
       ],
       projects: [
@@ -270,6 +284,14 @@ const CONTENT = {
           text: "A narrative anomaly game set in Buenos Aires: you're a taxi driver who has to work out where your passengers are going and spot who is a real person and who is only pretending. I did the programming and UI in a team of five.",
           cta: "Play on itch.io",
           imageAlt: "Bajada de Bandera cover art: a black and yellow Buenos Aires taxi at night in front of Caminito, La Boca.",
+        },
+        {
+          id: "netbreak",
+          title: "Netbreak",
+          badge: "Red Jam · 1st edition",
+          text: "A hacker simulator made for the Red Jam, run by the Red Point developer community: you steal data from companies and sell it on the black market to pay your debts and stay off the streets. I worked on the programming in a team of five.",
+          cta: "Play on itch.io",
+          imageAlt: "Netbreak cover art: an upside-down person with cables plugged into their head and a window of pixel skulls over their eyes.",
         },
       ],
       projects: [

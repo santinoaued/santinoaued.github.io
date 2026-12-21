@@ -715,6 +715,12 @@ main.is-switching {
   }
 }
 
+@media (min-width: 64rem) {
+  .featured {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
 /* ---------- Project cards ---------- */
 
 .card {
